@@ -69,6 +69,7 @@ PASS = chủ dự án xác nhận đạt trong phạm vi ca thử ghi dưới đ
 | QA12.4 | Bảo toàn lịch sử Gate V1 AutoCAD 2022 | V119 | PASS — chủ dự án xác nhận đạt khi kiểm tra chỉ đọc; chưa có kiểm kê hash độc lập hoặc thử lưu lịch sử mới |
 | QA12.5 | Lưu lịch sử khi ký lại Gate V1 | V119 | Deferred — chủ dự án tạm hoãn để bảo toàn Gate hiện hành; chưa kiểm thử giao dịch trên môi trường độc lập |
 | QA07.1b | Kiểm tra tồn tại danh tính Add-in riêng AutoCAD 2022 | V119 | Existing — chủ dự án xác nhận đã có danh tính; chưa kiểm tra xác thực khóa, không tạo lại |
+| QA07.2b | Kiểm tra khóa ký Add-in riêng AutoCAD 2022 | V119 | PASS — chủ dự án xác nhận các thao tác quản lý danh tính tương tự đã thử OK; không tạo lại khóa. Không suy rộng sang ký Gate, Runtime hoặc các ca âm chưa xác nhận riêng. |
 
 ## Cổng còn mở
 - QA10: ký Gate V2 AutoCAD 2022 và GstarCAD 2027, so sánh DLL/hash giữa bản ký, kiểm tra hủy, sai mật khẩu và hồ sơ chéo nền tảng còn chưa xác nhận.
@@ -81,4 +82,4 @@ PASS = chủ dự án xác nhận đạt trong phạm vi ca thử ghi dưới đ
 ## Quy trình cập nhật
 Mỗi lần chủ dự án báo PASS, cập nhật đúng mã QA, phiên bản, phạm vi, nguồn xác nhận và giới hạn còn tồn tại trong hồ sơ này trước khi chuyển bài tiếp. Không đánh dấu hoàn thành toàn phân hệ chỉ từ ca riêng lẻ. Giữ lịch sử V100 và các mốc cũ; không sửa code hay tăng version chỉ để cập nhật nghiệm thu.
 
-Mốc tiếp theo: QA07.2b — kiểm tra khóa ký Add-in riêng AutoCAD 2022 bằng tài khoản hiện hành. QA12.5 tạm hoãn; QA13/QA14 chưa đủ công cụ nghiệm thu toàn chuỗi.
+Mốc tiếp theo: QA10.1 — ký Gate V2 AutoCAD 2022 vào Pending, bảo toàn Gate V1 chính thức. Bỏ lặp thao tác quản lý danh tính đã được chủ dự án xác nhận OK; các ca chưa xác nhận riêng vẫn giữ trạng thái chưa kiểm chứng. QA12.5 tạm hoãn; QA13/QA14 chưa đủ công cụ nghiệm thu toàn chuỗi.
