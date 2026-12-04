@@ -79,6 +79,9 @@ GitHub: [Tidi6969](https://github.com/Tidi6969)
 
 ### Tổng thể hướng phát triển thực tế — TidiDcad
 
+**Tiến độ nghiệm thu hiện hành — V119 (04/12/2026):** Chủ dự án xác nhận Build V117 OK, Build Gate chung V118 OK và Build từ giao diện V119 OK; đã ký Gate AutoCAD 2025 vào Pending, kiểm tra chữ ký/Host và xác nhận QA11.5 PASS trên bản sao QA. Chưa công bố Gate V2, chưa nghiệm thu CAD Runtime, Integration V2 và toàn hệ thống. [Ma trận nghiệm thu từng chức năng V119](https://github.com/Tidi6969/DCAD/blob/main/Assessments/TidiDcad-V119.md) — cập nhật mỗi lần chủ dự án báo PASS. [Hồ sơ V100](https://github.com/Tidi6969/DCAD/blob/main/Assessments/TidiDcad-V100.md) và nội dung V68 dưới đây là lịch sử, không phải baseline phát triển mới nhất. ZIP V119 chưa xác minh trên GitHub; chỉ đồng bộ metadata.
+
+
 **Baseline duy trì hiện tại: V68 (kế thừa V61)** — giữ 01–06, chủ dự án xác nhận Setup V68 OK và hạng mục 08 SMBIOS 2/3 OK ngày 28/11/2026. Hạng mục 07 và 09 tạm dừng, System Check tạm hoãn. V59 vẫn là bản có bằng chứng xác nhận các ca SEC-AT với Dtscr V121 trên AutoCAD 2022; không suy rộng sang mọi host. Chi tiết theo Plan STD-20.
 
 | STT | Hạng mục bảo mật | Trạng thái / quyết định |
