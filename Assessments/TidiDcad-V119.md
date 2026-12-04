@@ -65,6 +65,7 @@ PASS = chủ dự án xác nhận đạt trong phạm vi ca thử ghi dưới đ
 | QA11.5 | DLL thay đổi bị từ chối | V119 | PASS theo xác nhận người dùng — gọi hàm xác minh trên bản sao QA, không qua GUI; log kết quả chi tiết chưa cung cấp |
 | QA12.1 | Kho Gate chính thức AutoCAD 2025 | V119 | PASS — chủ dự án xác nhận Signed vẫn rỗng sau ký Pending; chưa công bố Gate V2 |
 | QA12.2 | Bảo toàn Gate Pending AutoCAD 2025 | V119 | PASS — chủ dự án xác nhận đúng kho và đủ 3 file sau kiểm tra chữ ký/Host; chưa công bố |
+| QA12.3 | Mở lịch sử Gate AutoCAD 2025 | V119 | PASS — chủ dự án xác nhận đúng kho History; chưa kiểm tra nghiệp vụ lưu lịch sử V2 |
 
 ## Cổng còn mở
 - QA10: ký Gate V2 AutoCAD 2022 và GstarCAD 2027, so sánh DLL/hash giữa bản ký, kiểm tra hủy, sai mật khẩu và hồ sơ chéo nền tảng còn chưa xác nhận.
@@ -77,4 +78,4 @@ PASS = chủ dự án xác nhận đạt trong phạm vi ca thử ghi dưới đ
 ## Quy trình cập nhật
 Mỗi lần chủ dự án báo PASS, cập nhật đúng mã QA, phiên bản, phạm vi, nguồn xác nhận và giới hạn còn tồn tại trong hồ sơ này trước khi chuyển bài tiếp. Không đánh dấu hoàn thành toàn phân hệ chỉ từ ca riêng lẻ. Giữ lịch sử V100 và các mốc cũ; không sửa code hay tăng version chỉ để cập nhật nghiệm thu.
 
-Mốc tiếp theo: QA12.3 — kiểm tra mở lịch sử Gate đúng nền tảng AutoCAD 2025.
+Mốc tiếp theo: QA12.4 — kiểm tra bảo toàn lịch sử Gate V1 AutoCAD 2022 (chỉ đọc).
