@@ -70,9 +70,10 @@ PASS = chủ dự án xác nhận đạt trong phạm vi ca thử ghi dưới đ
 | QA12.5 | Lưu lịch sử khi ký lại Gate V1 | V119 | Deferred — chủ dự án tạm hoãn để bảo toàn Gate hiện hành; chưa kiểm thử giao dịch trên môi trường độc lập |
 | QA07.1b | Kiểm tra tồn tại danh tính Add-in riêng AutoCAD 2022 | V119 | Existing — chủ dự án xác nhận đã có danh tính; chưa kiểm tra xác thực khóa, không tạo lại |
 | QA07.2b | Kiểm tra khóa ký Add-in riêng AutoCAD 2022 | V119 | PASS — chủ dự án xác nhận các thao tác quản lý danh tính tương tự đã thử OK; không tạo lại khóa. Không suy rộng sang ký Gate, Runtime hoặc các ca âm chưa xác nhận riêng. |
+| QA10.1 | Ký Gate V2 AutoCAD 2022 | V119 | PASS — chủ dự án xác nhận ký vào Pending bằng Gate chung và bảo toàn Gate V1 hiện hành; chưa công bố V2, chưa thử CAD Runtime |
 
 ## Cổng còn mở
-- QA10: ký Gate V2 AutoCAD 2022 và GstarCAD 2027, so sánh DLL/hash giữa bản ký, kiểm tra hủy, sai mật khẩu và hồ sơ chéo nền tảng còn chưa xác nhận.
+- QA10: ký Gate V2 GstarCAD 2027, so sánh DLL/hash giữa bản ký, kiểm tra hủy, sai mật khẩu và hồ sơ chéo nền tảng còn chưa xác nhận.
 - QA12: lịch sử Gate từng nền tảng và các ca V1 còn chưa xác nhận đầy đủ.
 - QA13/QA14: công bố Gate V2, ký phê duyệt bằng chứng và CAD Runtime chưa nghiệm thu toàn chuỗi; Gate 2025 đang Pending, không coi là chính thức.
 - QA15/QA16: Integration V2, ký Add-in/phát hành đa nền tảng và hồi quy đầy đủ 5 tab còn mở.
@@ -82,4 +83,4 @@ PASS = chủ dự án xác nhận đạt trong phạm vi ca thử ghi dưới đ
 ## Quy trình cập nhật
 Mỗi lần chủ dự án báo PASS, cập nhật đúng mã QA, phiên bản, phạm vi, nguồn xác nhận và giới hạn còn tồn tại trong hồ sơ này trước khi chuyển bài tiếp. Không đánh dấu hoàn thành toàn phân hệ chỉ từ ca riêng lẻ. Giữ lịch sử V100 và các mốc cũ; không sửa code hay tăng version chỉ để cập nhật nghiệm thu.
 
-Mốc tiếp theo: QA10.1 — ký Gate V2 AutoCAD 2022 vào Pending, bảo toàn Gate V1 chính thức. Bỏ lặp thao tác quản lý danh tính đã được chủ dự án xác nhận OK; các ca chưa xác nhận riêng vẫn giữ trạng thái chưa kiểm chứng. QA12.5 tạm hoãn; QA13/QA14 chưa đủ công cụ nghiệm thu toàn chuỗi.
+Mốc tiếp theo: QA10.4 — đối chiếu SHA-256 DLL của hai bản Gate V2 đã ký cho AutoCAD 2022 và 2025; cùng nguồn Build phải có hash giống nhau. QA12.5 tạm hoãn; QA13/QA14 chưa đủ công cụ nghiệm thu toàn chuỗi.
