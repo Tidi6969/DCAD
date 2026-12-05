@@ -83,4 +83,4 @@ PASS = chủ dự án xác nhận đạt trong phạm vi ca thử ghi dưới đ
 ## Quy trình cập nhật
 Mỗi lần chủ dự án báo PASS, cập nhật đúng mã QA, phiên bản, phạm vi, nguồn xác nhận và giới hạn còn tồn tại trong hồ sơ này trước khi chuyển bài tiếp. Không đánh dấu hoàn thành toàn phân hệ chỉ từ ca riêng lẻ. Giữ lịch sử V100 và các mốc cũ; không sửa code hay tăng version chỉ để cập nhật nghiệm thu.
 
-Mốc tiếp theo: QA10.4 — đối chiếu SHA-256 DLL của hai bản Gate V2 đã ký cho AutoCAD 2022 và 2025; cùng nguồn Build phải có hash giống nhau. QA12.5 tạm hoãn; QA13/QA14 chưa đủ công cụ nghiệm thu toàn chuỗi.
+Mốc tiếp theo: chuyển phát triển V120 theo quyết định chủ dự án ngày 05/12/2026; các QA thủ công còn lại tạm hoãn để nghiệm thu tích hợp, không đánh dấu PASS. [Tiến độ phát triển V120](TidiDcad-V120.md).
