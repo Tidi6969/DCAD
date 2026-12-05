@@ -79,6 +79,9 @@ GitHub: [Tidi6969](https://github.com/Tidi6969)
 
 ### Tổng thể hướng phát triển thực tế — TidiDcad
 
+**Mốc phát triển V121 (05/12/2026):** D38 xuất Integration V2 dành riêng cho Runtime QA, ký bằng danh tính Gate đúng nền tảng, tách kho QA khỏi production. Kiểm thử portable 175/175, hồi quy V1 131/131 trên GCC và Clang; Windows/CAD/Graphifyy NotVerified. Production D38, ký Add-in V2 và bằng chứng Runtime vẫn chưa hoàn thiện. [Hồ sơ V121](https://github.com/Tidi6969/DCAD/blob/main/Assessments/TidiDcad-V121.md). ZIP nguồn bàn giao qua ChatGPT, chỉ đồng bộ metadata.
+
+
 **Mốc phát triển V120 (05/12/2026):** D37 bổ sung giao diện công bố và xác minh Gate V2 chính thức, chưa có luồng tạo bằng chứng Runtime/phê duyệt production hoàn chỉnh. QA portable PASS; Windows/CAD/Graphifyy NotVerified. Chủ dự án chuyển sang phát triển tiếp trước nghiệm thu tích hợp. [Hồ sơ V120](https://github.com/Tidi6969/DCAD/blob/main/Assessments/TidiDcad-V120.md). Chỉ metadata; ZIP nguồn bàn giao qua ChatGPT, chưa phát hành production.
 
 
