@@ -79,6 +79,9 @@ GitHub: [Tidi6969](https://github.com/Tidi6969)
 
 ### Tổng thể hướng phát triển thực tế — TidiDcad
 
+**Mốc phát triển V132 (06/12/2026):** lịch sử ZIP ghi và lọc nền tảng, bảo toàn lịch sử cũ, cải tiến thông tin bảo mật và chặn khôi phục PFX cũ ghi đè PFX hiện hành. Portable 188 ca mới + 1164 hồi quy mỗi GCC/Clang; SQLite 10/10, cấu trúc 32/32, payload 334/334. Chỉ mục 57 mục: 32 có mã nguồn, 9 partial, 9 located, 4 QA open, 3 policy open. Windows/CAD/Graphifyy NotVerified. [Hồ sơ V132](https://github.com/Tidi6969/DCAD/blob/main/Assessments/TidiDcad-V132.md).
+
+
 **Mốc phát triển V131 (06/12/2026):** bổ sung tiếp nhận Gate build độc lập có xác nhận Pending, lịch sử/khôi phục Gate, mở kho Add-in đúng nền tảng, xử lý trùng khi ký và lưu trữ nguồn chưa ký. Portable 55 ca mới + 1109 hồi quy mỗi GCC/Clang; 37 kiểm tra cấu trúc; payload 333/333. Chỉ mục 57 mục: 30 có mã nguồn, 11 partial, 9 located, 4 QA open, 3 policy open. Windows/CAD/Graphifyy NotVerified. [Hồ sơ V131](https://github.com/Tidi6969/DCAD/blob/main/Assessments/TidiDcad-V131.md).
 
 
