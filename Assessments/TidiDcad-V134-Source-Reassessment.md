@@ -1,0 +1,23 @@
+# V134 — Đối chiếu lại chỉ mục 57 yêu cầu theo source
+Ngày 06/12/2026 UTC+7. ZIP V134 SHA-256 f66ca11a566865912a4693510d450b22a9ccd67362912ee08db9d2ea76a9e7be, 1867 member, CRC PASS. Không thay ZIP/source, không tạo V135. Đây là phân loại sơ bộ theo source, không phải nghiệm thu.
+ 
+## Phân loại 57 mục, không đếm trùng
+- 37 có luồng source: 29 giữ nhóm có source theo anchor/hồ sơ (R002,021,025,026,029,036,037,038,039,044,045,047,048,049,050,052,053,058,059,063,064,079,096,100,101,106,108,116,125); 8 đã truy vết thêm (R076,082,091,097,114,122,123,124). 29 mục chưa được review độc lập từng hàm; không coi 37 là đủ code hoặc PASS.
+- 12 thiếu phạm vi/hoàn thiện: R004,034,043,046,054,055,056,057,062,066,075,095. R046/056/057 chuyển từ có source sang partial vì dùng cùng allowlist/danh sách backup cố định. 
+- R090: Inspector đã thay cơ chế tải Gate bằng SDK diagnostic, không nạp Gate; trust trước load của Client vẫn theo R097. Cần đối chiếu hành vi với chủ dự án và QA, không tự bỏ yêu cầu.
+- 3 policy: R015,094,118. 4 QA: R117,127,129,130. Không có kết luận production.
+ 
+## Bằng chứng đọc nguồn (đường dẫn tương đối payload)
+- Kiểm 57 index: 52 anchor chính xác, R058 dịch dòng, R116 excerpt cũ (ReleaseSecurity.cpp:549 thực tế Setup V134), R090/091 chỉ có đường dẫn file, R130 không có anchor. Anchor không chứng minh đủ nghiệp vụ.
+- R076: LicenseccManager/Source/Main.cpp:1510 mở Inspector; DcadLicenseInspector/Source/Main.cpp:177 -> DiagnosticVerify.h:9 -> LicenseccManager/Source/DcadLicenseSDK.cpp:30 xác minh seal, máy, Feature, UTC. R090/R091: Inspector không LoadLibrary; Gate/Source/DcadLicenseGate.cpp:120 kiểm direct API V2 từ chối; signed entry xác thực caller. Chưa chạy so sánh Windows V1/V2.
+- R082: DcadLicenseRequest/Source/Machine.cpp:47 từ chối multi-extent; chỉ bus ATA/SATA/NVMe/SAS/SCSI, không USB/removable; firmware và disk đọc độc lập. MachineProtocol.h kMinimumMachineMatches=1. Cần test phần cứng, không tự đổi chính sách.
+- R097: TidiDcad/Integration/DcadGateClientV2.cpp:197 CheckLicense, verify release trước load, so module, ABI/policy, signed entry. CAD runtime chưa thử.
+- R114: Build/StreamBuild.ps1:123-127 build TidiDcad/Request; Build_All.cmd worker build Licensecc/Gate/Inspector; root publish sau stage. RootPaths.json đã liệt kê 2 literal StreamBuild để Setup render; không kết luận lỗi root chỉ từ literal.
+- R122: LicenseccManager/Source/DcadSealTool.cpp:5 -> DcadSeal.cpp:336 IssueEnvelope, roundtrip VerifyEnvelope; thời hạn/máy/Feature được đánh giá ở SDK, không đồng nhất seal-only với runtime. R123: DcadLicenseVerify.cpp:16 CLI, Main.cpp:2029 export-features, :2126 ResolveV2ReleaseInputs, :2155 recheck. R124: Build/PublishRootBinaries.ps1:95-100 legacy transaction; SharedGateRelease.ps1:329 V2 publication riêng. Windows transaction chưa chạy.
+- R004/R095: TidiDcad/Source/PlatformRegistry.h ResolvePlatform/ResolvePlatformStores có resolver catalog; ReleaseTrust/PortableSecurity.ps1:649 Assert-CadIdentityTarget chỉ 27 target. R043/R046: :726 Get-CadIdentityPaths dùng guard chung. R054/055: :799 Get-CadGateBundlePaths sinh danh sách hardcode, :830 bundle; R056/057: :906 Get-CadAddinBundlePaths gọi danh sách Gate, :931 Invoke-CadAddinBundle. Cần đồng bộ cả recovery allowlist; không tự cấp Host trust.
+- R034: ReleaseSecurity.cpp:118 hiển thị public presence và Pending, tách verified official status; chưa thống nhất đủ trạng thái identity.
+- R062: IntegrationExport.cpp:502 OpenPublishedAddin đã có chọn nhiều file, :538 xử lý trùng ứng viên; danh sách/UX đầy đủ và Windows QA còn mở. R066: SharedGateRelease.ps1:862 lifecycle theo target, :1114 archive unsigned; không xóa vĩnh viễn, không tự đổi chính sách lưu nguồn.
+- R075: Main.cpp:1115 ListReleaseProducts vẫn lọc legacy; ReleaseSecurity.cpp:1317 so V2 catalog ở :1320. Chính sách tổng hợp tool suspended giữa CAD chưa chốt. R015: Catalog.cpp:462 MAX(feature_number)+1; :557 DELETE tất cả, số 01 tái sử dụng. R094/118: SharedGateRelease.ps1:189-192 Authenticode + thông tin vendor/product/year chưa có hợp đồng đối chiếu đủ.
+ 
+## Giới hạn và đề xuất
+Graphifyy không có executable; đồ thị thủ công, không đạt STD-19. Chưa rerun build/test, chưa 100 review độc lập, chưa QA Windows/CAD. Giữ hồ sơ V119 và V134 gốc. Nhóm V135 đề xuất R004/R095/R043/R046/R054/R055/R056/R057 làm một cụm phụ thuộc (catalog ID -> identity resolver -> paths -> backup/restore/recovery), giữ khóa/dữ liệu cũ và gate Host approval. R034 liên quan, review ảnh hưởng; chỉ chuyển trạng thái khi có bằng chứng. R062/R066/R075 xử lý cụm nghiệp vụ riêng, R015/R094/R118 cần quyết định chính sách. Không tạo version chỉ để sửa số liệu.
