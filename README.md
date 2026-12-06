@@ -79,6 +79,9 @@ GitHub: [Tidi6969](https://github.com/Tidi6969)
 
 ### Tổng thể hướng phát triển thực tế — TidiDcad
 
+**Mốc phát triển V125 (06/12/2026):** D38 xuất Integration V2 chính thức chỉ từ Gate D37 đã công bố và xác minh phê duyệt gốc, domain chữ ký riêng, kiểm tra cả sáu file, kho V2 tách V1/QA. Portable 212 ca mới + 586 hồi quy mỗi GCC/Clang; Windows/CAD/PowerShell/Graphifyy NotVerified. Chưa có issuer phê duyệt production đủ điều kiện; chưa ký Add-in hàng loạt và phát hành. [Hồ sơ V125](https://github.com/Tidi6969/DCAD/blob/main/Assessments/TidiDcad-V125.md). ZIP nguồn bàn giao qua ChatGPT, chỉ metadata.
+
+
 **Mốc phát triển V124 (06/12/2026):** Tab 3 nối chuẩn bị/khởi động/kiểm tra phiên Runtime và xác minh phê duyệt đã ký vào giao diện. Probe V2 thêm ca thiếu License riêng, đối chiếu PID, giữ V1 với phạm vi cũ. Portable 53 ca mới + 533 hồi quy mỗi GCC và Clang, CMake 20/20; Windows/PowerShell/CAD/Graphifyy NotVerified. Chưa có issuer production và ma trận Runtime đầy đủ; không coi D37 hoàn thành. [Hồ sơ V124](https://github.com/Tidi6969/DCAD/blob/main/Assessments/TidiDcad-V124.md). ZIP nguồn bàn giao qua ChatGPT, chỉ metadata.
 
 
