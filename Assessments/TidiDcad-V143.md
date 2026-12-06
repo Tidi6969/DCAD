@@ -14,3 +14,22 @@ Stop version churn: run one isolated Windows fixture batch from extracted V143: 
 
 ## Windows QA attempt — 06/12/2026 22:58 UTC+7
 Owner attempted `powershell.exe -NoProfile -File .\QA-V143\RunWindowsFixtures.ps1` on Windows. PowerShell rejected unsigned runner before execution (`UnauthorizedAccess`, not digitally signed). All six fixture groups remain NotVerified; no functional failure or PASS inferred. Next: inspect effective policy and available trusted code-signing certificates, use authorized signing path, no policy bypass. No source change or version increment.
+
+
+## Windows fixture results — 06/12/2026
+Owner reports running the isolated V143 Windows fixture runner successfully after SHA-256 of original ZIP matched the recorded digest and extraction into a separate unblocked QA folder. Five fixture groups PASS, one FAIL, four additional checks NotVerified. Results reported by owner; detailed logs not yet received or independently reviewed.
+
+| Check | Result |
+|---|---|
+| R055-legacy | PASS (fixture only) |
+| R066-archive | PASS (fixture only) |
+| R054-R057-catalog | FAIL (fixture failed or completion marker missing; root cause unknown) |
+| R055-R057-recovery | PASS (fixture only) |
+| R094-PE | PASS (fixture only) |
+| R127-zip | PASS (fixture only) |
+| R118-host-evidence | NotVerified (no HostListCsv) |
+| R118-mapping | NotVerified |
+| R117-MSVC-CAD-runtime | NotVerified |
+| R130-Graphifyy | NotVerified |
+
+Next: obtain full evidence folder ZIP/Report.csv and catalog fixture log, investigate the failure before source modification, rerun affected gates after correction. No production approval, no new requirement closure, no version increment. Mandatory failing fixture blocks release; do not infer real-world backup, Host trust or CAD acceptance from synthetic fixtures.
