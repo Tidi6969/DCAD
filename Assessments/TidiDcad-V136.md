@@ -1,0 +1,18 @@
+# TidiDcad V136 — archive recovery, batch preflight and backup cross-role checks
+Ngày 06/12/2026 UTC+7. Baseline V135 SHA-256 ce6cd4b02aaefc0aff85264f8623c5013320c28419d38839ff5a31d3335e18f0; 1920/1920 manifest digests and CRC verified. Source candidate, not production. No live data/keys/artifacts modified. [V135](TidiDcad-V135.md).
+
+## Actual code changes
+- R054: Gate bundle backup now uses the existing cross-role/platform RSA uniqueness check before signing the backup (already used by restore and Add-in backup). No changes to bundle format, trust, key generation or catalog. Full catalog/profile backup and blank-catalog recovery still open.
+- R062: duplicate ToolId or case-insensitive output filename blocks batch before history/confirmation, with explicit message. Existing serialization/approval checks retained.
+- R066: atomic intent/receipt write with temporary file, flush, hash check and no-overwrite rename. Retain committed intent on interruption. Tab 4 version menu adds explicit missing receipt recovery: preview validates target, path, original token, archived bytes, absent original and absent receipt; Apply requires root administrator authentication and rechecks token. Only writes missing administrative receipt, never moves/deletes Add-in, never grants publication permission. Pre-move/ambiguous cases and existing or partial legacy receipts remain manual. PowerShell/Windows runtime unverified.
+- 12 baseline files changed, 1909 unchanged; no deletion/new runtime file. Active Setup V136 version/context and canonical five-script embedded source synchronized. Updated manual dependency diagram and 57-item index in QA-V136; R116 anchor refreshed.
+- R075 and R090/R015/R094/R118 unchanged; policies not assumed. No requirement closed: 37 SOURCE_EVIDENCE, 12 PARTIAL, 1 CONTRACT_REVIEW, 3 POLICY_OPEN, 4 QA_OPEN = 57.
+
+## QA and delivery
+- 14 portable C++ regression harnesses per GCC and Clang, exit 0. New actual batch helper 600/600 per compiler, 100 distinct batches; previous administrative identity helper rerun 1254/1254 per compiler.
+- 15/15 static and pack checks, exact 336 native payload entries, canonical embedded scripts and native arrays match. Full ZIP CRC and manifest verified.
+- Diff count check initially expected 11 instead of 12; corrected (embedded header counted), not a source/test failure. Independent 100 source reviews, Graphifyy, MSVC/PowerShell/Setup/UI, actual Windows key backup/recovery and CAD runtime NotVerified. Windows fixture included, not run; no claim of full recovery/authentication QA. Graphifyy unavailable, manual dependency diagram only.
+- Source ZIP: TidiDcad-System-V136.zip, 1969 members, 6234563 bytes, SHA-256 c0d957838d22434a37eb246e9916087c5f6cb4209ea3d8e128d1514f29d59c9a. Delivered via ChatGPT; GitHub metadata only, no private keys/source upload.
+
+## Next consolidated development (V137 if source changes)
+Prioritize full catalog/platform profile backup+restore and conflict-safe matching portable identity; preserve catalog IDs, keys and existing Gate trust. Resolve R075 cross-platform issue/suspension policy and R015/R094/R118/R090 contract questions before code changing their semantics. Validate R054/R062/R066 on isolated Windows, graph baseline/final and all 57 items; no version bump solely to update QA. Continue STD-18/19/22 and related rules, 100 independent logic reviews requested, corrective retest up to 100 loops subject to HARD STOP, update GitHub after each source change. Always give concrete scope/changes of next version in every development delivery, per user request. Do not mark production or 53/57 achieved without evidence.
