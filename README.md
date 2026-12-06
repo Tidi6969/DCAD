@@ -79,6 +79,8 @@ GitHub: [Tidi6969](https://github.com/Tidi6969)
 
 ### Tổng thể hướng phát triển thực tế — TidiDcad
 
+**Mốc phát triển V134 (06/12/2026):** R004 thống nhất root C++ và dispatcher PowerShell, kiểm manifest trước render, bảo vệ đường dẫn Catalog/log; giữ dữ liệu và trust. 100 root datasets: 2964 model/static checks, 1600 compile-time assertions + 2761 hồi quy mỗi GCC/Clang; SQLite history 24/24, payload 335/335. 57 mục vẫn 32 có mã nguồn, 25 mở; R004 PARTIAL. Windows/CAD/Graphifyy NotVerified. [Hồ sơ V134 và bước kế tiếp](https://github.com/Tidi6969/DCAD/blob/main/Assessments/TidiDcad-V134.md). Bản nguồn qua ChatGPT, chưa production.
+
 **Mốc phát triển V133 (06/12/2026):** sửa lọc lịch sử ZIP R026/R106 theo 300 bản ghi phù hợp từng nền tảng, đọc snapshot và xóa trạng thái cũ khi lỗi; không thay schema hoặc quyền phát hành. Portable 1307 ca mới + 1352 hồi quy mỗi GCC/Clang; SQLite 24/24; payload 334/334. Chỉ mục 57 mục vẫn 32 có mã nguồn, 25 mở; Windows/CAD/Graphifyy NotVerified. [Hồ sơ V133 và yêu cầu rà soát mới](https://github.com/Tidi6969/DCAD/blob/main/Assessments/TidiDcad-V133.md). Bản nguồn qua ChatGPT, chưa production.
 
 **Mốc phát triển V132 (06/12/2026):** lịch sử ZIP ghi và lọc nền tảng, bảo toàn lịch sử cũ, cải tiến thông tin bảo mật và chặn khôi phục PFX cũ ghi đè PFX hiện hành. Portable 188 ca mới + 1164 hồi quy mỗi GCC/Clang; SQLite 10/10, cấu trúc 32/32, payload 334/334. Chỉ mục 57 mục: 32 có mã nguồn, 9 partial, 9 located, 4 QA open, 3 policy open. Windows/CAD/Graphifyy NotVerified. [Hồ sơ V132](https://github.com/Tidi6969/DCAD/blob/main/Assessments/TidiDcad-V132.md).
