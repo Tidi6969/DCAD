@@ -1,0 +1,20 @@
+# TidiDcad V138 — shared bundle pending guard and conservative rollback
+Ngày 06/12/2026 UTC+7. Baseline V137 SHA-256 16bc27fccbac10e7c9a93c4266dcf0f22a319b9cf0f650cd3eb326d1a17db13c, CRC and 2019/2019 manifest digests verified. [V137](TidiDcad-V137.md). STD-18 1.5, STD-19 1.1, STD-22 1.3 checked in scope. Source candidate only, not production.
+
+## Actual source changes
+- R054–R057: Gate/Add-in backup and restore check pending transactions for both roles under the shared SEC06 lock, including current and prospective inventories. A staged identity without live PFX/public files blocks both operations. Common bundle restore enforces add-only records before committing catalog metadata.
+- R055/R057: bundle journal rollback verifies allowlisted destination, add-only flags, ordinary paths, staging and destination hashes before deleting anything; rechecks each record immediately before deletion. If stage and destination both exist, even equal hashes, refuses rollback and preserves files/journal. Generic in-process rollback of newly added files also checks destination hash before deletion. Older non-add-only or ambiguous pending journals require manual inspection. Privileged concurrent modifications between check/delete remain outside guarantee; no cross-DB/filesystem atomicity introduced.
+- R034: four localized error messages; Setup V138 producer/consumer and embedded scripts synchronized. 8 baseline files modified, 2012 unchanged, no deletion. V137 signed backup formats, DB schema, key handling and Host approval unchanged. No live keys/data touched. R075 and R015/R094/R118/R090 remain open; no licensing/Host policy silently changed. No new R062/R066 change.
+- 57-item source index and manual dependency diagram updated in QA-V138; 37 SOURCE_EVIDENCE, 12 PARTIAL, 1 CONTRACT_REVIEW, 3 POLICY_OPEN, 4 QA_OPEN; no requirement newly closed. These counts do not represent accepted completion.
+
+## Executed QA
+- 1300/1300 portable recovery decision-model cases, 100 data variants; NOT execution of PowerShell. 1600/1600 SQLite checks (exact SQL and modeled transaction) rerun.
+- 14 C++ regression harnesses per GCC/Clang exit 0; additional administrative identity 1254/1254 and batch preflight 600/600 per compiler.
+- 42/42 static/pack checks; 336 payload entries and both native arrays/canonical five embedded scripts exact. Fixed stale Setup V137 UI reference during review before final pack/static checks. Final ZIP CRC and 2070 member digests verified.
+- Windows PowerShell/WinSQLite/CNG, MSVC/Setup/UI/CAD Runtime, actual key recovery, Graphifyy and 100 independent full-source reviews: NotVerified. Synthetic Windows fixture QA-V138/TestBundleRecoveryWindows.ps1 supplied, not run. Manual graph is not Graphifyy output. No production approval.
+
+## Delivery
+TidiDcad-System-V138.zip, 2071 files, 6569928 bytes, SHA-256 986e24d91dccd242121b7ee95b6f6d20d9af1f9257bbdee1cb127451029be4bc. Source ZIP delivered via ChatGPT; GitHub metadata only, no private keys/source uploaded.
+
+## Next
+Do not bump version for evidence alone. Run consolidated isolated Windows fixtures V132/V136/V137/V138 plus Graphifyy baseline/final; verify conflicts, interruption, enrollment, signing and full five-tab regression. V139 if source changes: fix actual findings and address remaining signed Host proof backup/restore only under approved contract; R075 aggregate eligibility/suspension requires explicit decision (platform-independent License, verify selected target at export; active/retired/unknown rules to confirm), R015/R094/R118/R090 likewise. Full absent-catalog recovery, old ambiguous journals and automatic Host import not implemented; preserve data and existing trust. Always update GitHub and propose concrete next-version changes, follow STD-18/19/22 and 100-review/retest requirements subject to HARD STOP.
