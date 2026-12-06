@@ -79,6 +79,8 @@ GitHub: [Tidi6969](https://github.com/Tidi6969)
 
 ### Tổng thể hướng phát triển thực tế — TidiDcad
 
+**Tiến độ hiện hành V142 (06/12/2026):** R004/R025/R075/R079/R127 đồng bộ kiểm tra target, danh mục, License, Gate, Add-in và hash ZIP V1/V2 trước công bố. 39/57 SOURCE_EVIDENCE, 12 PARTIAL, 1 CONTRACT_REVIEW, 1 POLICY_OPEN, 4 QA_OPEN; chưa đóng thêm hạng mục. 3506 phép kiểm mới, 14 bộ hồi quy chính và 8 bộ liên kết mỗi compiler GCC/Clang đều PASS trong phạm vi portable. Windows/CAD/Graphifyy/100 review độc lập NotVerified. Bộ QA Windows tập trung chưa chạy. [Hồ sơ V142 và bước tiếp theo](https://github.com/Tidi6969/DCAD/blob/main/Assessments/TidiDcad-V142.md). Chưa production; giữ các mốc lịch sử.
+
 **Tiến độ hiện hành V141 (06/12/2026):** R075 bổ sung kiểm tra target V1 AutoCAD 2022 đang hoạt động; R090 đồng bộ kiểm tra đầu vào Inspector và Gate V1; R094/R118 thống nhất thu thập bằng chứng Host, chưa xác minh mapping hãng/đời CAD. 39/57 SOURCE_EVIDENCE, 12 PARTIAL, 1 CONTRACT_REVIEW, 1 POLICY_OPEN, 4 QA_OPEN; chưa đóng thêm hạng mục. 6100 phép đối chiếu Inspector/Gate V1 mỗi compiler với SDK mô phỏng; 18 kiểm tra tĩnh và 336 payload khớp. Windows/CAD/Graphifyy/100 review độc lập NotVerified. [Hồ sơ V141 và bước tiếp theo](https://github.com/Tidi6969/DCAD/blob/main/Assessments/TidiDcad-V141.md). Chưa production; giữ các mốc lịch sử.
 
 **Tiến độ hiện hành V140 (06/12/2026):** 39/57 SOURCE_EVIDENCE (68,4%; không phải tỷ lệ nghiệm thu), 12 PARTIAL, 1 CONTRACT_REVIEW, 1 POLICY_OPEN, 4 QA_OPEN. R015/R075 đã triển khai mã nguồn; R094 một phần; R118/R090 chưa đủ bằng chứng thực tế. Toàn bộ nghiệm thu hiện hành NotVerified. [Hồ sơ V140 và phạm vi bước tiếp theo](https://github.com/Tidi6969/DCAD/blob/main/Assessments/TidiDcad-V140.md).
