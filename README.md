@@ -79,6 +79,9 @@ GitHub: [Tidi6969](https://github.com/Tidi6969)
 
 ### Tổng thể hướng phát triển thực tế — TidiDcad
 
+**Mốc phát triển V130 (06/12/2026):** triển khai năm mục OPEN cũ: Tab 2 độc lập (R002), mở/xuất nguồn Gate (R036/037), gói sao lưu/khôi phục Add-in (R056/057). Hồi quy 1109/1109 mỗi GCC/Clang, 45 kiểm tra cấu trúc và payload 333/333. Còn 15 partial, 9 located, 4 QA open, 3 policy open; Windows/CAD/Graphifyy NotVerified. Chưa phải bản hoàn chỉnh. [Hồ sơ V130](https://github.com/Tidi6969/DCAD/blob/main/Assessments/TidiDcad-V130.md).
+
+
 **Mốc phát triển V129 (06/12/2026):** Bổ sung ký phê duyệt Gate/Add-in sau xác nhận nghiệm thu độc lập, khôi phục phiên bản Add-in, ngừng/khôi phục phát hành và chọn Runtime đúng nền tảng. Portable 32 ca mới + 1077 hồi quy mỗi GCC/Clang; payload 333/333. Đối chiếu nguồn 57 mục: 17 present, 4 changed, 15 partial, 9 located, 4 QA open, 5 open, 3 policy open. Windows/CAD/Graphifyy NotVerified. Chưa hoàn thiện toàn bộ phạm vi, không phải production. [Hồ sơ V129](https://github.com/Tidi6969/DCAD/blob/main/Assessments/TidiDcad-V129.md).
 
 
