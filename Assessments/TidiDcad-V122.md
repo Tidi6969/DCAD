@@ -28,3 +28,16 @@ ZIP bàn giao qua ChatGPT, không có Setup.exe build sẵn, không phải bản
 Tiếp theo V123: phát triển tiếp luồng xác minh bộ Add-in QA, thu nhận/xác minh bằng chứng Runtime đủ điều kiện và phê duyệt D37; sau đó hoàn thiện Integration V2 chính thức, ký Add-in chính thức và phát hành đa nền tảng. Các QA thủ công còn lại tạm hoãn tới nghiệm thu tích hợp.
 
 [Lịch sử V121](TidiDcad-V121.md) · [V120](TidiDcad-V120.md) · [Nghiệm thu V119](TidiDcad-V119.md).
+
+
+## Bản nguồn V122 bàn giao ngày 06/12/2026 (UTC+7) — bổ sung xác minh Add-in QA
+
+Giữ nguyên biên bản 05/12 ở trên vì có SHA-256 khác. Kết quả dưới đây chỉ áp dụng ZIP mới bàn giao trong lượt 06/12, phát triển trực tiếp từ V121 (không khẳng định kế thừa mọi thay đổi của ZIP V122 ngày 05/12).
+
+- Tab 4: ký/xác minh từng Add-in QA theo nền tảng, kiểm tra Integration V2, Tool/Feature, Host, output, hash và danh tính ký. AutoCAD 2022 giữ V1. Sửa chặn cũ tại Tab 3 khi xuất Integration V2 ngoài 2022.
+- Giữ Authenticode, Gate DLL, Licensecc, hợp đồng wire, khóa và schema. Biên bản QA ký RSA-PSS ràng buộc package và hash thành phẩm; lưu cùng Integration.zip tại Platforms/<Target>/Integration/<ToolId>/QA/V2/Signed/Signed-<timestamp>-<guid>/DProgram (biên bản và ZIP ở thư mục job). Không ghi đè job trước.
+- Phạm vi ký từng file QA, chưa ký hàng loạt production; biên bản không chứng minh provenance build. Cách ly kho theo quy trình và domain biên bản, không khẳng định Gate ngăn mọi trường hợp sao chép thủ công.
+- QA Linux: 319/319 Integration/hợp đồng ký (175 hồi quy D38 + 144 mới), 131/131 Integration V1, 30/30 hợp đồng Gate Add-in, trên mỗi GCC và Clang. Native payload 325/325; RootPaths 16/16; nguồn nhúng Integration 7/7; ZIP CRC và đối chiếu 1412 file PASS.
+- Windows MSVC, Setup, UI, PowerShell/C# codec, Authenticode, giao dịch thật, CAD APPLOAD/Runtime và Graphifyy: NotVerified.
+- SHA-256 ZIP TidiDcad-System-V122.zip ngày 06/12: fd70b485af1a80ebb3bfa9cd6223cf92777f8b069ef10c2d8ee6c0060e512a5f. Không có Setup.exe build sẵn, không phải production. Chỉ metadata trên GitHub; source và log nội bộ bàn giao trong ChatGPT.
+- Bước tiếp theo: V123 — thu nhận/xác minh bằng chứng Runtime thực tế và phê duyệt D37; không giả lập kết quả. Sau đó Integration chính thức, ký hàng loạt và phát hành. Không chuyển PASS portable thành nghiệm thu Windows/CAD.
