@@ -79,6 +79,9 @@ GitHub: [Tidi6969](https://github.com/Tidi6969)
 
 ### Tổng thể hướng phát triển thực tế — TidiDcad
 
+**Mốc phát triển V123 (06/12/2026):** D37 bổ sung phiên Runtime QA Prepare/Launch/Review ràng buộc Gate Pending, Host, D39 signed job, QA License và challenge; build probe từ Client QA đã xuất. CMake 20/20, 533 ca hồi quy C++ trên mỗi GCC và Clang; Windows/PowerShell/CAD/Graphifyy NotVerified. Chỉ xác minh phê duyệt bên ngoài đã có, chưa cấp phê duyệt production hoặc hoàn thành negative matrix. Workflow CLI, chưa tích hợp GUI mới. [Hồ sơ V123](https://github.com/Tidi6969/DCAD/blob/main/Assessments/TidiDcad-V123.md). ZIP nguồn bàn giao qua ChatGPT; chỉ metadata.
+
+
 **Mốc V122 ngày 06/12/2026 — bản nguồn bổ sung:** ký và xác minh Add-in V2 QA, biên bản ký ràng buộc ZIP Integration và hash thành phẩm, sửa chặn xuất V2 ngoài 2022. Portable 319/319, hồi quy V1 131/131, Gate contract 30/30 trên GCC và Clang; Windows/AuthentiCode/CAD/Graphifyy NotVerified. [Hồ sơ V122](https://github.com/Tidi6969/DCAD/blob/main/Assessments/TidiDcad-V122.md) lưu riêng theo SHA-256, giữ lịch sử 05/12 vì ZIP khác. Baseline phát triển của ZIP mới là V121. Tiếp theo Runtime và phê duyệt D37. Không phải production; chỉ metadata.
 
 
