@@ -50,7 +50,7 @@ Execution order is dependency-based: QA01/02 → QA03/04 → QA05.01/.03/.02 →
 | ID | Hạng mục | Status | Actual/evidence |
 |---|---|---|---|
 | QA05.01.1 | Thêm nền tảng | PASS | 07/12/2026: Ban đầu báo TARGET_INVALID; kiểm tra ManualTarget + addTarget trên source V149 với QACAD/QA CAD/2026/x64/.arx đạt. Sau hướng dẫn nhập lại, chủ dự án xác nhận PASS ca thêm nền tảng, trùng/hủy, không yêu cầu SDK hay tự tạo khóa. Nguyên nhân lỗi ban đầu chưa xác định; không sửa code. |
-| QA05.01.2 | Thông tin nền tảng | Pending | — |
+| QA05.01.2 | Thông tin nền tảng | PASS | 07/12/2026: 3 ảnh UI của chủ dự án: AutoCAD 2022/2025 và QA CAD 2026 đều x64/.arx, kho AutoCAD2022/AutoCAD2025/Target-28 riêng; Gate/Add-in chưa thiết lập, file V1 được phân biệt với Gate V2 chính thức chưa có. QACAD báo chưa có hợp đồng Host V2 hỗ trợ, không tự cấp quyền ký. PASS hiển thị thông tin/trạng thái; chưa xác minh chữ ký hoặc Host thực tế. |
 | QA05.01.3 | Sửa tên hiển thị | Pending | — |
 | QA05.02.1 | Mở mã nguồn Gate | Pending | — |
 | QA05.02.2 | Xuất mã nguồn Gate | Pending | — |
