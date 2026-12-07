@@ -30,7 +30,7 @@ Execution order is dependency-based: QA01/02 → QA03/04 → QA05.01/.03/.02 →
 | QA03.3 | Đăng ký Feature, xem danh sách | PASS | 07/12/2026: Chủ dự án xác nhận PASS theo ca đăng ký FeatureA1/A2, FeatureB1, FeatureC1; mã đúng ToolId, không trùng, từ chối tên trùng và cập nhật số lượng. Kết quả do chủ dự án báo cáo. |
 | QA03.4 | Xóa mềm Feature, không tái cấp | PASS | 07/12/2026: Chủ dự án xác nhận PASS: FeatureA2 chuyển sang đã xóa, FeatureA3 không tái sử dụng mã, FeatureA1 giữ nguyên, 2 Feature hoạt động. Kết quả do chủ dự án báo cáo. |
 | QA03.5 | Purge, hai xác nhận, high-water, biên 99 | PARTIAL | 07/12/2026: Chủ dự án xác nhận PASS thao tác xóa hoàn toàn trên DqaDelete, hai lần hủy bảo toàn dữ liệu, xác nhận xóa và cấp FeatureC2 không tái sử dụng mã. Biên 99 Feature chưa kiểm thử; giữ PARTIAL cho toàn bước, kiểm tra riêng trên bản sao. |
-| QA03.6 | Xóa Tool, danh sách lịch sử, reopen | Pending | — |
+| QA03.6 | Xóa Tool, danh sách lịch sử, reopen | PASS | 07/12/2026: Chủ dự án xác nhận PASS ca DqaDelete: hủy không mất dữ liệu, xóa đăng ký giữ lịch sử/ToolId sau mở lại, DqaAlpha và DqaBeta không bị ảnh hưởng. Kết quả do chủ dự án báo cáo. |
 
 ## QA04 — Tab 2
 
