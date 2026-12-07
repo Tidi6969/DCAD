@@ -42,7 +42,7 @@ Execution order is dependency-based: QA01/02 → QA03/04 → QA05.01/.03/.02 →
 | QA04.4 | Đổi tên/đăng ký lại máy | PASS | 07/12/2026: Chủ dự án xác nhận PASS theo ca đổi tên May-Test-02, hủy và đăng ký lại bằng .dreq hợp lệ, giữ ID hồ sơ, cập nhật nhận diện và lịch sử, không tự cấp License. Kết quả do chủ dự án báo cáo. |
 | QA04.5 | Ngừng/khôi phục KH/máy | PASS | 07/12/2026: Chủ dự án xác nhận PASS ca ngừng sử dụng và khôi phục May-Test-02 và QA01-Test, chặn cấp phép mới khi ngừng, bảo toàn ID, nhận diện và lịch sử. Kết quả do chủ dự án báo cáo. |
 | QA04.6 | Refresh/tìm kiếm/lọc | PASS | 07/12/2026: Chủ dự án xác nhận PASS ca tìm kiếm, làm mới, chuyển bộ lọc và chọn qua lại khách hàng; giữ lựa chọn hợp lệ, hiển thị đúng máy, không treo/nhầm hồ sơ. Kết quả do chủ dự án báo cáo. |
-| QA04.7 | Xóa hồ sơ chưa phát hành | Pending | — |
+| QA04.7 | Xóa hồ sơ chưa phát hành | PASS | 07/12/2026: Chủ dự án xác nhận PASS ca hủy/xóa máy May-Test-02 và xóa khách hàng QA05 chưa phát hành; không ảnh hưởng hồ sơ khác. Chặn xóa hồ sơ đã phát hành kiểm tra riêng tại QA07.8. |
 | QA04.8 | Chuẩn bị cấp phép, độc lập issuer | Pending | — |
 
 ## QA05 — Tab 3
