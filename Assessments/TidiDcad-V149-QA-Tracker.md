@@ -56,7 +56,7 @@ Execution order is dependency-based: QA01/02 → QA03/04 → QA05.01/.03/.02 →
 | QA05.02.2 | Xuất mã nguồn Gate | PASS | 07/12/2026: Chủ dự án xác nhận PASS ca xuất ZIP nguồn Gate theo hướng dẫn, gồm hủy và xuất lại, source/Build CMD/public trust, không chứa private key, mật khẩu, SDK hay dữ liệu KH. Kết quả do chủ dự án báo cáo; ZIP/log chưa gửi để kiểm tra độc lập. |
 | QA05.02.3 | Build Gate chung | PASS | 07/12/2026: Chủ dự án xác nhận PASS ca Build Gate chung theo hướng dẫn: tạo DcadLicenseGate.dll, không yêu cầu SDK CAD, có log/hồ sơ Build, không tự ký hay ghi đè Gate chính thức. Kết quả do chủ dự án báo cáo; log và DLL chưa được kiểm tra độc lập. |
 | QA05.02.4 | Tiếp nhận Gate | PASS | 07/12/2026: Chủ dự án xác nhận PASS ca từ chối DLL không hợp lệ và tiếp nhận DcadLicenseGate.dll cùng hồ sơ Build vào kho chờ ký; không tự ký hoặc thay Gate chính thức. Kết quả do chủ dự án báo cáo; hồ sơ/DLL chưa được kiểm tra độc lập. |
-| QA05.03.1 | Root thiết lập | Pending | — |
+| QA05.03.1 | Root thiết lập | Blocked | 07/12/2026: Chủ dự án báo Blocked, nghi Root đã có sẵn từ lần cài đặt/môi trường trước nên không có VM sạch để kiểm thử thiết lập lần đầu. Đối chiếu Setup.ps1 V149: luồng build/cài đặt không gọi RootSetup hoặc tạo Root Authority; script ghi rõ không overlay DData, DUser, IssuerPrivate. Chưa đủ bằng chứng kết luận bộ cài tạo Root; có thể dữ liệu khóa đã tồn tại từ trước và được giữ nguyên. Không xóa hoặc tạo lại khóa để thử. Có thể tiếp tục QA05.03.2 nếu Gốc: Kiểm tra đang khả dụng; ca VM sạch và Existing trên bản sao cần kiểm thử riêng. |
 | QA05.03.2 | Root kiểm tra | Pending | — |
 | QA05.03.3 | Root đổi mật khẩu | Pending | — |
 | QA05.03.4 | Gate thiết lập | Pending | — |
