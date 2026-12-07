@@ -17,7 +17,7 @@ Execution order is dependency-based: QA01/02 → QA03/04 → QA05.01/.03/.02 →
 
 | ID | Hạng mục | Status | Actual/evidence |
 |---|---|---|---|
-| QA02.1 | Build Setup, version, cài đặt | PARTIAL | Anh xác nhận cài thành công, chưa đủ log 5 module và PASS RELEASE V149 |
+| QA02.1 | Build Setup, version, cài đặt | PARTIAL | 07/12/2026: Chủ dự án xác nhận Build, cài đặt và mở đủ 5 tab bình thường; smoke test PASS theo báo cáo. Chưa có log 5 module/PASS RELEASE V149, chưa xác minh nội dung tab. |
 | QA02.2 | Cài mới, thiếu dependency, hủy/thử lại | Pending | — |
 | QA02.3 | Update/repair, 5 tab, DPI, ESC | Pending | — |
 
