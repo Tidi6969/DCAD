@@ -54,7 +54,7 @@ Execution order is dependency-based: QA01/02 → QA03/04 → QA05.01/.03/.02 →
 | QA05.01.3 | Sửa tên hiển thị | PASS | 07/12/2026: Chủ dự án xác nhận PASS ca đổi tên QA CAD 2026 thành QA CAD Test, kiểm tra lại thông tin; mã kho Target-28, danh tính quản trị, phiên bản và định dạng giữ nguyên. Kết quả do chủ dự án báo cáo. |
 | QA05.02.1 | Mở mã nguồn Gate | PASS | 07/12/2026: Chủ dự án kiểm tra lại đúng nút Mở mã nguồn, xác nhận PASS; mỗi lần tạo thư mục làm việc riêng và báo Đã tạo bản làm việc riêng, không sửa cache Build. Khớp ReleaseSecurity.cpp:1195–1203, GateSource:Open, GateSource/SourceWork. Lỗi không tìm thấy nút trước đó đã giải quyết bằng hướng dẫn đúng nhãn. Không sửa code. |
 | QA05.02.2 | Xuất mã nguồn Gate | PASS | 07/12/2026: Chủ dự án xác nhận PASS ca xuất ZIP nguồn Gate theo hướng dẫn, gồm hủy và xuất lại, source/Build CMD/public trust, không chứa private key, mật khẩu, SDK hay dữ liệu KH. Kết quả do chủ dự án báo cáo; ZIP/log chưa gửi để kiểm tra độc lập. |
-| QA05.02.3 | Build Gate chung | Pending | — |
+| QA05.02.3 | Build Gate chung | PASS | 07/12/2026: Chủ dự án xác nhận PASS ca Build Gate chung theo hướng dẫn: tạo DcadLicenseGate.dll, không yêu cầu SDK CAD, có log/hồ sơ Build, không tự ký hay ghi đè Gate chính thức. Kết quả do chủ dự án báo cáo; log và DLL chưa được kiểm tra độc lập. |
 | QA05.02.4 | Tiếp nhận Gate | Pending | — |
 | QA05.03.1 | Root thiết lập | Pending | — |
 | QA05.03.2 | Root kiểm tra | Pending | — |
