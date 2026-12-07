@@ -37,7 +37,7 @@ Execution order is dependency-based: QA01/02 → QA03/04 → QA05.01/.03/.02 →
 | ID | Hạng mục | Status | Actual/evidence |
 |---|---|---|---|
 | QA04.1 | Thêm 10 KH, trùng/hủy/lỗi lưu | PARTIAL | 07/12/2026: Chủ dự án xác nhận PASS kiểm tra giao diện thêm khách hàng, đã đăng ký 5 KH; còn 5 KH để đủ ca 10 liên tiếp theo STD22 và chưa giả lập lỗi ghi database. Không ghi PASS toàn bước. |
-| QA04.2 | Sửa KH, history | Pending | — |
+| QA04.2 | Sửa KH, history | PASS | 07/12/2026: Chủ dự án xác nhận PASS ca sửa QA01 thành QA01-Test, cập nhật ghi chú, giữ mã KH, lịch sử sửa đổi và hủy không thay đổi dữ liệu. Kết quả do chủ dự án báo cáo. |
 | QA04.3 | DCAD_ID và thêm máy | Pending | — |
 | QA04.4 | Đổi tên/đăng ký lại máy | Pending | — |
 | QA04.5 | Ngừng/khôi phục KH/máy | Pending | — |
