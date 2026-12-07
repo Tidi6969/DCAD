@@ -1,0 +1,145 @@
+# V149 — QA tracker, source-based plan 01
+
+Baseline ZIP SHA256 `aeb5a8023c9a5269e2c490d2cb063c1e65ce47bae6a21404a7cd0cd16b1d0ade`. STD19 v1.1; STD22 v1.3. No source change. 83 checkpoints, mapped locally to all 57 historical requirement IDs; mapping is not implementation or acceptance. Each checkpoint may include several positive/negative cases. Detailed source anchors and expected/actual conditions retained in local QA plan delivered in chat; no private graph or keys committed here.
+
+Initial status: 2/83 PASS (ZIP identity and Windows fixture batch only), 1 PARTIAL, 1 NotVerified, 79 pending. Owner-reported results; V149 detailed logs not yet supplied. Four fixture exclusions remain open. No V143 pass transfer. No final approval. Update each ID with input, expected/actual, status, host/target, date and sanitized evidence. Mandatory failure blocks dependent actions; do not modify production. Separate per-target Build/Load/Runtime. Graphifyy actual execution required; manual source trace not PASS.
+
+Execution order is dependency-based: QA01/02 → QA03/04 → QA05.01/.03/.02 → QA10.1 → QA05.04.1–3 → QA05.05.1 QA mode → QA06.0 and QA07.Q → QA05.P1–P3 → QA05.05.1 official → QA06.5/.6 → QA10.2 → QA06.7–9 → QA07.4–8 → QA08/09/QA10.3–5. QA11 prepare in parallel. QA07.Q blocked if no legitimate QA licenses available; never relax VerifyIssueEligibility. Gate history needs two approved generations. UI-only/backup checks can be done earlier. QA02.1 installation partial, not full Setup acceptance. No destructive test on live installation.
+
+## QA01 — Kiểm thử tự động
+
+| ID | Hạng mục | Status | Actual/evidence |
+|---|---|---|---|
+| QA01.1 | SHA-256 ZIP | PASS | CertUtil khớp digest theo báo cáo anh |
+| QA01.2 | Windows fixtures | PASS | 12 PASS, 0 FAIL, 4 NotVerified; console anh gửi 07/12/2026 |
+
+## QA02 — Build/Setup
+
+| ID | Hạng mục | Status | Actual/evidence |
+|---|---|---|---|
+| QA02.1 | Build Setup, version, cài đặt | PARTIAL | Anh xác nhận cài thành công, chưa đủ log 5 module và PASS RELEASE V149 |
+| QA02.2 | Cài mới, thiếu dependency, hủy/thử lại | Pending | — |
+| QA02.3 | Update/repair, 5 tab, DPI, ESC | Pending | — |
+
+## QA03 — Tab 1
+
+| ID | Hạng mục | Status | Actual/evidence |
+|---|---|---|---|
+| QA03.1 | Đăng ký 3 Tool QA, validation | Pending | — |
+| QA03.2 | Sửa ghi chú, xem chi tiết, hủy | Pending | — |
+| QA03.3 | Đăng ký Feature, xem danh sách | Pending | — |
+| QA03.4 | Xóa mềm Feature, không tái cấp | Pending | — |
+| QA03.5 | Purge, hai xác nhận, high-water, biên 99 | Pending | — |
+| QA03.6 | Xóa Tool, danh sách lịch sử, reopen | Pending | — |
+
+## QA04 — Tab 2
+
+| ID | Hạng mục | Status | Actual/evidence |
+|---|---|---|---|
+| QA04.1 | Thêm 10 KH, trùng/hủy/lỗi lưu | Pending | — |
+| QA04.2 | Sửa KH, history | Pending | — |
+| QA04.3 | DCAD_ID và thêm máy | Pending | — |
+| QA04.4 | Đổi tên/đăng ký lại máy | Pending | — |
+| QA04.5 | Ngừng/khôi phục KH/máy | Pending | — |
+| QA04.6 | Refresh/tìm kiếm/lọc | Pending | — |
+| QA04.7 | Xóa hồ sơ chưa phát hành | Pending | — |
+| QA04.8 | Chuẩn bị cấp phép, độc lập issuer | Pending | — |
+
+## QA05 — Tab 3
+
+| ID | Hạng mục | Status | Actual/evidence |
+|---|---|---|---|
+| QA05.01.1 | Thêm nền tảng | Pending | — |
+| QA05.01.2 | Thông tin nền tảng | Pending | — |
+| QA05.01.3 | Sửa tên hiển thị | Pending | — |
+| QA05.02.1 | Mở mã nguồn Gate | Pending | — |
+| QA05.02.2 | Xuất mã nguồn Gate | Pending | — |
+| QA05.02.3 | Build Gate chung | Pending | — |
+| QA05.02.4 | Tiếp nhận Gate | Pending | — |
+| QA05.03.1 | Root thiết lập | Pending | — |
+| QA05.03.2 | Root kiểm tra | Pending | — |
+| QA05.03.3 | Root đổi mật khẩu | Pending | — |
+| QA05.03.4 | Gate thiết lập | Pending | — |
+| QA05.03.5 | Gate kiểm tra | Pending | — |
+| QA05.03.6 | Gate đổi mật khẩu | Pending | — |
+| QA05.03.7 | Add-in V2 thiết lập | Pending | — |
+| QA05.03.8 | Add-in V2 kiểm tra | Pending | — |
+| QA05.03.9 | Add-in V2 đổi mật khẩu | Pending | — |
+| QA05.04.1 | Ký Gate chờ nghiệm thu | Pending | — |
+| QA05.04.2 | Kiểm tra chữ ký | Pending | — |
+| QA05.04.3 | Mở kho Gate | Pending | — |
+| QA05.04.4 | Lịch sử và restore Gate | Pending | — |
+| QA05.05.1 | Integration QA và chính thức | Pending | — |
+| QA05.06.1 | Sao lưu Gate | Pending | — |
+| QA05.06.2 | Khôi phục Gate | Pending | — |
+| QA05.06.3 | Sao lưu Add-in | Pending | — |
+| QA05.06.4 | Khôi phục Add-in | Pending | — |
+| QA05.P1 | Runtime QA 7 quan sát | Pending | — |
+| QA05.P2 | Phê duyệt Runtime độc lập | Pending | — |
+| QA05.P3 | Công bố Gate và verify | Pending | — |
+| QA05.X | Bảo trì V1, nâng cao, recovery | Pending | — |
+
+## QA06 — Tab 4
+
+| ID | Hạng mục | Status | Actual/evidence |
+|---|---|---|---|
+| QA06.0 | Build/ký Add-in QA | Pending | — |
+| QA06.1 | Mở kho chưa ký | Pending | — |
+| QA06.2 | Mở kho đã ký | Pending | — |
+| QA06.3 | Chọn hợp lệ | Pending | — |
+| QA06.4 | Bỏ chọn/làm mới/đổi target | Pending | — |
+| QA06.5 | Ký hàng loạt ứng viên | Pending | — |
+| QA06.6 | Kiểm tra đã ký | Pending | — |
+| QA06.7 | Đề nghị/phê duyệt/kích hoạt | Pending | — |
+| QA06.8 | Lịch sử và restore V2 | Pending | — |
+| QA06.9 | Ngừng/khôi phục/lưu trữ | Pending | — |
+
+## QA07 — Tab 5
+
+| ID | Hạng mục | Status | Actual/evidence |
+|---|---|---|---|
+| QA07.Q | License QA hợp lệ, không bypass eligibility | Pending | — |
+| QA07.1 | Thiết lập issuer/Inspector | Pending | — |
+| QA07.2 | KH/máy, lọc, chọn quyền | Pending | — |
+| QA07.3 | Đánh dấu/phạm vi/thời hạn | Pending | — |
+| QA07.4 | Tạo/cấp lại License | Pending | — |
+| QA07.5 | Kiểm tra License/lịch sử | Pending | — |
+| QA07.6 | Runtime chuẩn | Pending | — |
+| QA07.7 | ZIP Tab2 và Tab5 | Pending | — |
+| QA07.8 | Lịch sử ZIP/không xóa hồ sơ đã cấp | Pending | — |
+
+## QA08 — Đồng bộ
+
+| ID | Hạng mục | Status | Actual/evidence |
+|---|---|---|---|
+| QA08.1 | Catalog và target giữa tab | Pending | — |
+| QA08.2 | Bản nháp và xác nhận | Pending | — |
+| QA08.3 | Hai tiến trình, idle refresh | Pending | — |
+| QA08.4 | Thay nhận diện/retire/DB lỗi | Pending | — |
+| QA08.5 | Kho file, commit và gián đoạn | Pending | — |
+
+## QA09 — Khôi phục
+
+| ID | Hạng mục | Status | Actual/evidence |
+|---|---|---|---|
+| QA09.1 | Full offline backup đúng root | Pending | — |
+| QA09.2 | Thiếu DB/key/pending; fail closed | Pending | — |
+| QA09.3 | Xác minh dữ liệu/khóa/License sau restore | Pending | — |
+
+## QA10 — CAD
+
+| ID | Hạng mục | Status | Actual/evidence |
+|---|---|---|---|
+| QA10.1 | Host thực tế và mapping | Pending | — |
+| QA10.2 | Build/Load/Runtime Add-in ứng viên | Pending | — |
+| QA10.3 | Runtime ZIP đã công bố | Pending | — |
+| QA10.4 | MachinePolicy và Inspector parity | Pending | — |
+| QA10.5 | Purge và License cũ; V1 2022 | Pending | — |
+
+## QA11 — Graphifyy
+
+| ID | Hạng mục | Status | Actual/evidence |
+|---|---|---|---|
+| QA11.1 | GR01–02 pin và offline | NotVerified | CLI chưa có trong môi trường đọc source |
+| QA11.2 | GR03–07 fixture/ignore/so graph | Pending | — |
+| QA11.3 | GR08 DCAD và đối chiếu yêu cầu | Pending | — |
