@@ -49,7 +49,7 @@ Execution order is dependency-based: QA01/02 → QA03/04 → QA05.01/.03/.02 →
 
 | ID | Hạng mục | Status | Actual/evidence |
 |---|---|---|---|
-| QA05.01.1 | Thêm nền tảng | Blocked | 07/12/2026: Chủ dự án gửi ảnh TARGET_INVALID khi thêm nền tảng. Giá trị thực tế trong hộp thoại chưa xác nhận. Đọc IntegrationExport.cpp:286–296, IntegrationModel.h:123–130, Catalog.cpp:338–342/385–388; biên dịch GCC và chạy ManualTarget + addTarget từ source V149 trên SQLite tạm với QACAD/QA CAD/2026/x64/.arx: PASS. UI Windows chưa xác minh nguyên nhân; yêu cầu ảnh đầy đủ các trường trước khi lưu, chưa kết luận lỗi code. |
+| QA05.01.1 | Thêm nền tảng | PASS | 07/12/2026: Ban đầu báo TARGET_INVALID; kiểm tra ManualTarget + addTarget trên source V149 với QACAD/QA CAD/2026/x64/.arx đạt. Sau hướng dẫn nhập lại, chủ dự án xác nhận PASS ca thêm nền tảng, trùng/hủy, không yêu cầu SDK hay tự tạo khóa. Nguyên nhân lỗi ban đầu chưa xác định; không sửa code. |
 | QA05.01.2 | Thông tin nền tảng | Pending | — |
 | QA05.01.3 | Sửa tên hiển thị | Pending | — |
 | QA05.02.1 | Mở mã nguồn Gate | Pending | — |
