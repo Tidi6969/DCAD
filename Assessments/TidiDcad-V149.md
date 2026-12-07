@@ -13,3 +13,7 @@ Owner requested one comprehensive source candidate rather than incremental manua
 
 ## Next: one consolidated test campaign
 Use QA-V149/COMPREHENSIVE-TEST.md and RunWindowsFixtures.ps1; isolated Windows setup with existing Dependencies, five-tab connected workflow, real Gate/Add-in approval and history, real License/ZIP/CAD, cross-process refresh and offline restore on separate VM. Preserve all original keys/data, never overwrite live root. Stop on mandatory FAIL, gather one combined evidence set, no intermediate version-only churn. STD18/19/22 official revisions read; Graphifyy unavailable, manual graph only.
+
+
+## QA01 Windows fixture start — signature policy blocked
+Owner attempted the V149 consolidated fixture runner on Windows 10.0.19045.3803 with short TEMP/TMP and process-local RemoteSigned. PowerShell rejected the unsigned script before execution (UnauthorizedAccess). No fixture results yet; QA01 remains NotVerified/blocked, not a functional FAIL. Actual available V149 ZIP SHA256 rechecked and matches the recorded release. Next: verify owner's ZIP hash, remove downloaded-file zone marker from that verified ZIP only, extract to a new QA folder and retry with session-local RemoteSigned. If still blocked, inspect effective policy; do not change machine policy. No source change or version increment.
